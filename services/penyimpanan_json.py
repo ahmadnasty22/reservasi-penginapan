@@ -1,9 +1,9 @@
+
 import json
 from pathlib import Path
 
 
 class PenyimpananJSON:
-    
     def __init__(self, folder="data"):
         self.folder = Path(folder)
         try:
@@ -16,7 +16,9 @@ class PenyimpananJSON:
     def _lokasi_file(self, nama_file):
         nama = Path(nama_file)
         if nama.name != str(nama_file) or nama.suffix.lower() != ".json":
-            raise ValueError("Nama file harus berupa nama file JSON, contoh: kamar.json")
+            raise ValueError(
+                "Nama file harus berupa nama file JSON, contoh: kamar.json"
+            )
         return self.folder / nama
 
     def baca(self, nama_file):
@@ -35,7 +37,9 @@ class PenyimpananJSON:
 
             return data
         except (json.JSONDecodeError, OSError, ValueError) as error:
-            raise RuntimeError(f"Gagal membaca file '{nama_file}': {error}") from error
+            raise RuntimeError(
+                f"Gagal membaca file '{nama_file}': {error}"
+            ) from error
 
     def tulis(self, nama_file, data):
         path = self._lokasi_file(nama_file)
@@ -54,4 +58,6 @@ class PenyimpananJSON:
                     file_sementara.unlink()
             except OSError:
                 pass
-            raise RuntimeError(f"Gagal menyimpan file '{nama_file}': {error}") from error
+            raise RuntimeError(
+                f"Gagal menyimpan file '{nama_file}': {error}"
+            ) from error
