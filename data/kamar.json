@@ -1,1 +1,32 @@
-[]
+[
+    {
+        "nomor": "101",
+        "tipe": "STANDAR",
+        "status": "TERSEDIA"
+    },
+    {
+        "nomor": "102",
+        "tipe": "STANDAR",
+        "status": "TERSEDIA"
+    },
+    {
+        "nomor": "103",
+        "tipe": "STANDAR",
+        "status": "PERAWATAN"
+    },
+    {
+        "nomor": "201",
+        "tipe": "VIP",
+        "status": "TERSEDIA"
+    },
+    {
+        "nomor": "202",
+        "tipe": "VIP",
+        "status": "TERSEDIA"
+    },
+    {
+        "nomor": "203",
+        "tipe": "VIP",
+        "status": "TERSEDIA"
+    }
+]

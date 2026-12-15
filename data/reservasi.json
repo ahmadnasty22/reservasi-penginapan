@@ -1,1 +1,56 @@
-[]
+[
+    {
+        "id": "1A2B3C4D",
+        "tamu_id": "A1B2C3D4",
+        "nomor_kamar": "101",
+        "tgl_check_in": "2026-12-01",
+        "tgl_check_out": "2026-12-04",
+        "total_biaya": 600000.0,
+        "status": "SELESAI"
+    },
+    {
+        "id": "2B3C4D5E",
+        "tamu_id": "B2C3D4E5",
+        "nomor_kamar": "201",
+        "tgl_check_in": "2026-12-13",
+        "tgl_check_out": "2026-12-17",
+        "total_biaya": 1200000.0,
+        "status": "CHECK_IN"
+    },
+    {
+        "id": "3C4D5E6F",
+        "tamu_id": "C3D4E5F6",
+        "nomor_kamar": "102",
+        "tgl_check_in": "2026-12-20",
+        "tgl_check_out": "2026-12-22",
+        "total_biaya": 400000.0,
+        "status": "DIKONFIRMASI"
+    },
+    {
+        "id": "4D5E6F7A",
+        "tamu_id": "D4E5F6A7",
+        "nomor_kamar": "202",
+        "tgl_check_in": "2026-12-24",
+        "tgl_check_out": "2026-12-27",
+        "total_biaya": 900000.0,
+        "status": "MENUNGGU_PEMBAYARAN"
+    },
+    {
+        "id": "5E6F7A8B",
+        "tamu_id": "E5F6A7B8",
+        "nomor_kamar": "101",
+        "tgl_check_in": "2026-12-18",
+        "tgl_check_out": "2026-12-19",
+        "total_biaya": 200000.0,
+        "status": "DIBATALKAN"
+    },
+    {
+        "id": "6F7A8B9C",
+        "tamu_id": "A1B2C3D4",
+        "nomor_kamar": "203",
+        "tgl_check_in": "2026-12-28",
+        "tgl_check_out": "2026-12-30",
+        "total_biaya": 600000.0,
+        "status": "DIKONFIRMASI"
+    }
+]

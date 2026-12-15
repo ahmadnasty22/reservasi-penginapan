@@ -1,1 +1,26 @@
-[]
+[
+    {
+        "id": "7A8B9C0D",
+        "reservasi_id": "1A2B3C4D",
+        "jumlah": 600000.0,
+        "tanggal": "2026-11-30"
+    },
+    {
+        "id": "8B9C0D1E",
+        "reservasi_id": "2B3C4D5E",
+        "jumlah": 1200000.0,
+        "tanggal": "2026-12-12"
+    },
+    {
+        "id": "9C0D1E2F",
+        "reservasi_id": "3C4D5E6F",
+        "jumlah": 400000.0,
+        "tanggal": "2026-12-14"
+    },
+    {
+        "id": "0D1E2F3A",
+        "reservasi_id": "6F7A8B9C",
+        "jumlah": 600000.0,
+        "tanggal": "2026-12-14"
+    }
+]
